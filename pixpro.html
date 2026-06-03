@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>دسته‌بندی‌ها | PixShow</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/category.css">
+    <link rel="stylesheet" href="assets/css/pixpro.css">
+
+</head>
+
+<body class="light">
+
+    <div class="mobile-app">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo-area">
+                    <img src="assets/image/Logo-Type.png" class="logo-text" alt="PixShow Logo">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="searchToggleBtn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn" id="menuToggleBtn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+            <div class="search-expandable" id="searchExpandable">
+                <div class="search-box">
+                    <input type="text" placeholder="جستجو در کسب و کارهای مازندران..." id="searchInput">
+                    <button class="icon-btn" id="searchExecBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- صفحه پیکس پرو - نسخه لاکچری و خاص -->
+            <div class="pixpro-page">
+
+                <!-- هدر اختصاصی با المان‌های سه بعدی -->
+                <div class="pixpro-hero">
+                    <div class="pixpro-hero-bg"></div>
+                    <div class="pixpro-hero-content">
+                        <div class="pixpro-badge">
+                            <i class="fas fa-crown"></i>
+                            <span>عضویت ویژه</span>
+                        </div>
+                        <h1>پیکس <span class="pro-text">پرو</span></h1>
+                        <p class="pixpro-description">
+                            پیکس پرو یک سرویس اشتراک ویژه برای کسب‌وکارهاست که امکانات انحصاری،
+                            آمار پیشرفته و پشتیبانی اختصاصی را در اختیار شما قرار می‌دهد.
+                        </p>
+                        <div class="pixpro-hero-buttons">
+                            <button class="btn-pro-primary" id="startProBtn">
+                                <i class="fas fa-crown"></i>
+                                عضویت در پیکس پرو
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <button class="btn-pro-secondary" id="learnMoreProBtn">
+                                <i class="fas fa-info-circle"></i>
+                                اطلاعات بیشتر
+                            </button>
+                        </div>
+                    </div>
+                    <div class="pixpro-hero-stats">
+                        <div class="hero-stat">
+                            <span class="hero-stat-number" data-count="500">0</span>
+                            <span class="hero-stat-label">کسب‌وکار پرو</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number" data-count="98">0</span>
+                            <span class="hero-stat-label">رضایت کاربران</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number" data-count="24">0</span>
+                            <span class="hero-stat-label">پشتیبانی ساعته</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مزایا با کارت‌های شیشه‌ای آبی -->
+                <div class="pixpro-features">
+                    <div class="section-header-center">
+                        <div class="section-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h2>چرا پیکس پرو؟</h2>
+                        <p>امکانات ویژه‌ای که شما را از دیگران متمایز می‌کند</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-glass">
+                            <div class="feature-glass-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>آمار لحظه‌ای</h3>
+                            <p>مشاهده آمار بازدید و عملکرد کسب‌وکار در لحظه</p>
+                            <div class="feature-badge">جدید</div>
+                        </div>
+                        <div class="feature-glass">
+                            <div class="feature-glass-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h3>نشان ویژه</h3>
+                            <p>دریافت نشان طلایی و برجسته شدن در نتایج جستجو</p>
+                            <div class="feature-badge">طلایی</div>
+                        </div>
+                        <div class="feature-glass">
+                            <div class="feature-glass-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h3>پشتیبانی VIP</h3>
+                            <p>پشتیبانی اختصاصی و اولویت در رسیدگی به درخواست‌ها</p>
+                        </div>
+                        <div class="feature-glass">
+                            <div class="feature-glass-icon">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <h3>تحلیل رقبا</h3>
+                            <p>بررسی بازار و تحلیل عملکرد رقبا در استان</p>
+                        </div>
+                        <div class="feature-glass">
+                            <div class="feature-glass-icon">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <h3>اولویت در رزرو</h3>
+                            <p>رزرو زودهنگام تبلیغات و سرویس‌های ویژه</p>
+                        </div>
+                        <div class="feature-glass">
+                            <div class="feature-glass-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>گارانتی کیفیت</h3>
+                            <p>ضمانت بازگشت وجه در صورت عدم رضایت</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- پلن‌های اشتراک (طراحی کارتی مدرن) -->
+                <div class="pixpro-plans">
+                    <div class="section-header-center">
+                        <div class="section-icon">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <h2>پلن‌های اشتراک</h2>
+                        <p>هر پلنی که مناسب شماست را انتخاب کنید</p>
+                    </div>
+
+                    <div class="plans-slider-container">
+                        <div class="plans-slider" id="plansSliderPro">
+                            <!-- پلن پایه -->
+                            <div class="plan-card-modern">
+                                <div class="plan-card-header">
+                                    <i class="fas fa-user"></i>
+                                    <h3>پایه</h3>
+                                    <div class="plan-price">رایگان</div>
+                                    <div class="plan-period">دائمی</div>
+                                </div>
+                                <div class="plan-card-divider"></div>
+                                <ul class="plan-features-list">
+                                    <li><i class="fas fa-check-circle"></i> ثبت کسب‌وکار</li>
+                                    <li><i class="fas fa-check-circle"></i> نمایش در نتایج</li>
+                                    <li><i class="fas fa-times-circle"></i> آمار پیشرفته</li>
+                                    <li><i class="fas fa-times-circle"></i> نشان ویژه</li>
+                                </ul>
+                                <button class="plan-card-btn free-plan-btn">شروع رایگان</button>
+                            </div>
+
+                            <!-- پلن پیکس پرو (ویژه) -->
+                            <div class="plan-card-modern pro-plan-card">
+                                <div class="plan-popular-badge">
+                                    <i class="fas fa-star"></i> محبوب‌ترین
+                                </div>
+                                <div class="plan-card-header">
+                                    <i class="fas fa-crown"></i>
+                                    <h3>پیکس پرو</h3>
+                                    <div class="plan-price">۱۹۹<span>هزار</span></div>
+                                    <div class="plan-period">ماهانه</div>
+                                </div>
+                                <div class="plan-card-divider"></div>
+                                <ul class="plan-features-list">
+                                    <li><i class="fas fa-check-circle"></i> تمام امکانات پایه</li>
+                                    <li><i class="fas fa-check-circle"></i> آمار لحظه‌ای و پیشرفته</li>
+                                    <li><i class="fas fa-check-circle"></i> نشان طلایی ویژه</li>
+                                    <li><i class="fas fa-check-circle"></i> پشتیبانی VIP ۲۴ ساعته</li>
+                                    <li><i class="fas fa-check-circle"></i> تخفیف‌های انحصاری</li>
+                                </ul>
+                                <button class="plan-card-btn pro-plan-btn" id="subscribeProPlan">عضویت در پیکس
+                                    پرو</button>
+                            </div>
+
+                            <!-- پلن سازمانی -->
+                            <div class="plan-card-modern">
+                                <div class="plan-card-header">
+                                    <i class="fas fa-building"></i>
+                                    <h3>سازمانی</h3>
+                                    <div class="plan-price">۴۹۹<span>هزار</span></div>
+                                    <div class="plan-period">ماهانه</div>
+                                </div>
+                                <div class="plan-card-divider"></div>
+                                <ul class="plan-features-list">
+                                    <li><i class="fas fa-check-circle"></i> تمام امکانات پرو</li>
+                                    <li><i class="fas fa-check-circle"></i> چند کاربر همزمان</li>
+                                    <li><i class="fas fa-check-circle"></i> مشاوره اختصاصی</li>
+                                    <li><i class="fas fa-check-circle"></i> تبلیغات ویژه</li>
+                                    <li><i class="fas fa-check-circle"></i> API اختصاصی</li>
+                                </ul>
+                                <button class="plan-card-btn org-plan-btn">تماس با ما</button>
+                            </div>
+
+                            <!-- پلن ویژه (اختیاری) -->
+                            <div class="plan-card-modern">
+                                <div class="plan-card-header">
+                                    <i class="fas fa-gem"></i>
+                                    <h3>طلایی</h3>
+                                    <div class="plan-price">۷۹۹<span>هزار</span></div>
+                                    <div class="plan-period">ماهانه</div>
+                                </div>
+                                <div class="plan-card-divider"></div>
+                                <ul class="plan-features-list">
+                                    <li><i class="fas fa-check-circle"></i> تمام امکانات سازمانی</li>
+                                    <li><i class="fas fa-check-circle"></i> تبلیغات در صفحه اول</li>
+                                    <li><i class="fas fa-check-circle"></i> مشاوره رایگان ماهانه</li>
+                                    <li><i class="fas fa-check-circle"></i> گزارش اختصاصی</li>
+                                    <li><i class="fas fa-check-circle"></i> اولویت در پشتیبانی</li>
+                                </ul>
+                                <button class="plan-card-btn pro-plan-btn">درخواست مشاوره</button>
+                            </div>
+                        </div>
+
+                        <!-- دکمه‌های ناوبری اسلایدر -->
+                        <div class="plans-slider-nav">
+                            <button class="plans-slider-next" id="plansSliderNext" onclick="scrollPlansRight()">
+                                <i class="fas fa-chevron-right"></i> <!-- آیکون راست برای بعدی -->
+                            </button>
+                            <button class="plans-slider-prev" id="plansSliderPrev" onclick="scrollPlansLeft()">
+                                <i class="fas fa-chevron-left"></i> <!-- آیکون چپ برای قبلی -->
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- نظرات کاربران (اسلایدر) -->
+                <div class="pixpro-testimonials">
+                    <div class="section-header-center">
+                        <div class="section-icon">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <h2>آنها که به ما اعتماد کردند</h2>
+                        <p>نظرات کاربران پیکس پرو</p>
+                    </div>
+                    <div class="testimonials-slider-container">
+                        <div class="testimonials-slider" id="testimonialsSliderPro">
+                            <div class="testimonial-glass">
+                                <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                                <p class="testimonial-text-pro">"با عضویت در پیکس پرو، کسب‌وکارم ۷۰٪ رشد کرد و مشتریان
+                                    زیادی جذب شدم."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                                    <div class="author-info">
+                                        <strong>علی محمدی</strong>
+                                        <span>رستوران دریایی آرزو</span>
+                                    </div>
+                                </div>
+                                <div class="testimonial-rating-pro">★★★★★</div>
+                            </div>
+                            <div class="testimonial-glass">
+                                <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                                <p class="testimonial-text-pro">"آمار لحظه‌ای و تحلیل رقبا واقعاً فوق‌العاده است. بهترین
+                                    تصمیم بود."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                                    <div class="author-info">
+                                        <strong>سارا احمدی</strong>
+                                        <span>کافه کارینی</span>
+                                    </div>
+                                </div>
+                                <div class="testimonial-rating-pro">★★★★★</div>
+                            </div>
+                            <div class="testimonial-glass">
+                                <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                                <p class="testimonial-text-pro">"پشتیبانی VIP عالی و پاسخگویی سریع. حتماً پیشنهاد
+                                    می‌کنم."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                                    <div class="author-info">
+                                        <strong>رضا کریمی</strong>
+                                        <span>اقامتگاه دلیران</span>
+                                    </div>
+                                </div>
+                                <div class="testimonial-rating-pro">★★★★★</div>
+                            </div>
+                            <div class="testimonial-glass">
+                                <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                                <p class="testimonial-text-pro">"نشان ویژه باعث شد برندم در نتایج اول نمایش داده بشه.
+                                    بی‌نظیره!"</p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                                    <div class="author-info">
+                                        <strong>زهرا نوری</strong>
+                                        <span>کلینیک زیبایی مهر</span>
+                                    </div>
+                                </div>
+                                <div class="testimonial-rating-pro">★★★★★</div>
+                            </div>
+                        </div>
+                        <div class="testimonials-nav">
+                            <button class="testimonial-next" id="testimonialNext"><i
+                                    class="fas fa-chevron-right"></i></button>
+                            <button class="testimonial-prev" id="testimonialPrev"><i
+                                    class="fas fa-chevron-left"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA نهایی با افکت -->
+                <div class="pixpro-final-cta">
+                    <div class="final-cta-content">
+                        <div class="final-cta-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>همین حالا به خانواده پیکس پرو بپیوندید</h3>
+                        <p>اولین ماه اشتراک ویژه با تخفیف ۵۰٪ برای کاربران جدید</p>
+                        <button class="final-cta-btn" id="finalProBtn">
+                            <span>شروع کن</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <button class="nav-item" data-tab="categories" onclick="window.location.href='category.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-th-large"></i>
+                </div>
+                <span>دسته‌ها</span>
+            </button>
+
+            <button class="nav-item" data-tab="explore" onclick="window.location.href='map.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-map"></i>
+                </div>
+                <span>اکتشاف</span>
+            </button>
+
+            <button class="nav-item" data-tab="home" onclick="window.location.href='index.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-home"></i>
+                </div>
+                <span>خانه</span>
+            </button>
+
+            <button class="nav-item active" data-tab="pixpro" onclick="window.location.href='pixpro.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <span>پیکس پرو</span>
+            </button>
+
+            <button class="nav-item" data-tab="profile" onclick="window.location.href='profile.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <span>ناحیه کاربری</span>
+            </button>
+        </div>
+
+        <div class="sidebar" id="mainSidebar">
+            <div class="sidebar-header">
+                <div class="logo-side">
+                    <img src="assets/image/Logo-Type.png" alt="PixShow Logo">
+                </div>
+                <button class="close-sidebar" id="closeMainSidebar"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="sidebar-menu-item">
+                <button id="categoriesMoreBtn">
+                    <div class="item-content">
+                        <i class="fas fa-layer-group"></i>
+                        <span>دسته بندی ها</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </button>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="contact.html">
+                    <div class="item-content">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>تماس با ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-info-circle"></i>
+                        <span>درباره ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-blog"></i>
+                        <span>وبلاگ</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+
+            <!-- ========== گزینه‌های جدید برای صاحبان کسب و کار ========== -->
+            <div class="business-options-section">
+                <div class="business-options-divider">
+                    <span>صاحبان مشاغل</span>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="registerBusinessBtn">
+                        <div class="item-content">
+                            <i class="fas fa-store"></i>
+                            <span>ثبت کسب و کار</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="businessPanelBtn">
+                        <div class="item-content">
+                            <i class="fas fa-chart-line"></i>
+                            <span>ورود به پنل</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer-btns">
+                <button class="side-btn side-btn-outline" id="sidebarThemeBtn">
+                    <i class="fas fa-moon"></i> تغییر تم
+                </button>
+                <button class="side-btn side-btn-primary" id="loginSidebarBtn">
+                    <i class="fas fa-user-plus"></i> ثبت نام / ورود
+                </button>
+            </div>
+        </div>
+
+        <div class="second-sidebar" id="secondSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToMainBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-list-ul"></i> دسته‌بندی‌ها</h4>
+            </div>
+            <div class="category-list">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-utensils"></i>
+                        <span>غذا و خوراکی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-spa"></i>
+                        <span>خدمات زیبایی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>پزشکی و سلامت</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-hotel"></i>
+                        <span>اقامت و سفر</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-landmark"></i>
+                        <span>بیمه، املاک و حقوقی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-tools"></i>
+                        <span>خدمات و تعمیرات</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>آموزش</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-store"></i>
+                        <span>فروشگاه</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-car"></i>
+                        <span>خدمات خودرو</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-futbol"></i>
+                        <span>ورزش و سرگرمی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="third-sidebar" id="thirdSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToSecondBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-utensils"></i> غذا و خوراکی</h4>
+            </div>
+            <div class="category-list">
+                <a href="business-list.html" data-subcategory="رستوران"><i class="fas fa-utensils"></i> رستوران</a>
+                <a href="business-list.html" data-subcategory="فست فود"><i class="fas fa-hamburger"></i> فست فود</a>
+                <a href="business-list.html" data-subcategory="کافه و کافی شاپ"><i class="fas fa-mug-hot"></i> کافه و
+                    کافی شاپ</a>
+                <a href="business-list.html" data-subcategory="بستنی فروشی"><i class="fas fa-ice-cream"></i> بستنی
+                    فروشی</a>
+                <a href="business-list.html" data-subcategory="نانوایی"><i class="fas fa-bread-slice"></i> نانوایی</a>
+                <a href="business-list.html" data-subcategory="تهیه غذا و کترینگ"><i class="fas fa-utensils"></i> تهیه
+                    غذا و کترینگ</a>
+                <a href="business-list.html" data-subcategory="قنادی"><i class="fas fa-cake-candles"></i> قنادی</a>
+                <a href="business-list.html" data-subcategory="کله پزی"><i class="fas fa-drumstick-bite"></i> کله
+                    پزی</a>
+                <a href="business-list.html" data-subcategory="میوه فروشی"><i class="fas fa-apple-alt"></i> میوه
+                    فروشی</a>
+                <a href="business-list.html" data-subcategory="آش و حلیم فروشی"><i class="fas fa-utensil-spoon"></i> آش
+                    و حلیم فروشی</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/page-manager.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/pixpro.js"></script>
+</body>
+
+</html>

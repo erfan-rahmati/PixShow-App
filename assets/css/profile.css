@@ -1,0 +1,49 @@
+.guest-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    min-height: 60vh;
+}
+
+.guest-icon i {
+    font-size: 80px;
+    color: #0052D4;
+    opacity: 0.5;
+    margin-bottom: 20px;
+}
+
+.guest-container h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+body.dark .guest-container h3 {
+    color: #f1f5f9;
+}
+
+.guest-container p {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.guest-login-btn {
+    background: linear-gradient(135deg, #0052D4, #4364F7);
+    border: none;
+    padding: 14px 32px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.guest-login-btn:active {
+    transform: scale(0.96);
+}

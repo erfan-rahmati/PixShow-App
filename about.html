@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>دسته‌بندی‌ها | PixShow</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+
+</head>
+
+<body class="light">
+
+    <div class="mobile-app">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo-area">
+                    <img src="assets/image/Logo-Type.png" class="logo-text" alt="PixShow Logo">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="searchToggleBtn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn" id="menuToggleBtn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+            <div class="search-expandable" id="searchExpandable">
+                <div class="search-box">
+                    <input type="text" placeholder="جستجو در کسب و کارهای مازندران..." id="searchInput">
+                    <button class="icon-btn" id="searchExecBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- صفحه درباره ما - PixShow نسخه حرفه‌ای -->
+            <div class="about-page">
+
+                <!-- بنر بالای صفحه با انیمیشن -->
+                <div class="about-hero">
+                    <div class="about-hero-bg"></div>
+                    <div class="about-hero-particles"></div>
+                    <div class="about-hero-content">
+                        <h1>درباره <span class="highlight">ما</span></h1>
+                        <p>پلتفرم تخصصی معرفی کسب‌وکارهای برتر مازندران</p>
+                        <div class="about-hero-buttons">
+                            <button class="about-btn-primary" id="contactUsBtn">
+                                <i class="fas fa-envelope"></i> ارتباط با ما
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <button class="about-btn-secondary" id="exploreBusinessBtn">
+                                <i class="fas fa-store"></i> مشاهده کسب‌وکارها
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="about-hero-scroll">
+                        <span>بیشتر بدانید</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+
+                <!-- داستان PixShow -->
+                <div class="about-story">
+                    <div class="about-story-content">
+                        <div class="about-story-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <h2>داستان PixShow</h2>
+                        <div class="about-story-text">
+                            <p>PixShow در سال ۱۴۰۲ با هدف معرفی کسب‌وکارهای برتر استان مازندران متولد شد. ایده اولیه این
+                                پلتفرم زمانی شکل گرفت که متوجه شدیم بسیاری از کسب‌وکارهای محلی و خانوادگی با وجود کیفیت
+                                بالا، به درستی به مردم معرفی نمی‌شوند.</p>
+                            <p>ما تصمیم گرفتیم پلی بین مردم و کسب‌وکارهای اصیل مازندران ایجاد کنیم. امروز PixShow با بیش
+                                از ۵۰۰ کسب‌وکار فعال و ۲۰۰۰ کاربر روزانه، به یکی از معتبرترین پلتفرم‌های معرفی کسب‌وکار
+                                در شمال کشور تبدیل شده است.</p>
+                        </div>
+                    </div>
+                    <div class="about-story-stats">
+                        <div class="story-stat">
+                            <span class="stat-number-about" data-count="500">0</span>
+                            <span class="stat-label-about">کسب‌وکار فعال</span>
+                        </div>
+                        <div class="story-stat">
+                            <span class="stat-number-about" data-count="2000">0</span>
+                            <span class="stat-label-about">کاربر روزانه</span>
+                        </div>
+                        <div class="story-stat">
+                            <span class="stat-number-about" data-count="98">0</span>
+                            <span class="stat-label-about">رضایت کاربران</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ویژگی‌های کلیدی -->
+                <div class="about-features">
+                    <div class="about-section-header">
+                        <i class="fas fa-star"></i>
+                        <h2>چرا PixShow؟</h2>
+                        <p>ویژگی‌هایی که ما را از دیگران متمایز می‌کند</p>
+                    </div>
+                    <div class="features-about-grid">
+                        <div class="feature-about-card">
+                            <div class="feature-about-icon">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                            <h4>نقشه هوشمند</h4>
+                            <p>جستجوی کسب‌وکارها روی نقشه تعاملی مازندران</p>
+                            <div class="feature-hover-effect"></div>
+                        </div>
+                        <div class="feature-about-card">
+                            <div class="feature-about-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>امتیازدهی واقعی</h4>
+                            <p>نظرات و امتیازات کاربران واقعی بدون دستکاری</p>
+                            <div class="feature-hover-effect"></div>
+                        </div>
+                        <div class="feature-about-card">
+                            <div class="feature-about-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4>تایید اصالت</h4>
+                            <p>بررسی و تایید اصالت کسب‌وکارها قبل از ثبت</p>
+                            <div class="feature-hover-effect"></div>
+                        </div>
+                        <div class="feature-about-card">
+                            <div class="feature-about-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>آمار پیشرفته</h4>
+                            <p>ابزارهای تحلیلی برای کسب‌وکارهای عضو پیکس پرو</p>
+                            <div class="feature-hover-effect"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ماموریت و چشم‌انداز -->
+                <div class="pixshow-full-mission">
+                    <div class="pixshow-mission-container">
+                        <div class="pixshow-mission-card">
+                            <div class="pixshow-mission-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <div class="pixshow-mission-content">
+                                <h3>ماموریت ما</h3>
+                                <p>ارائه بهترین تجربه جستجو و معرفی کسب‌وکارهای محلی مازندران و کمک به رشد کسب‌وکارهای
+                                    کوچک و متوسط</p>
+                            </div>
+                        </div>
+                        <div class="pixshow-mission-divider"></div>
+                        <div class="pixshow-mission-card">
+                            <div class="pixshow-mission-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div class="pixshow-mission-content">
+                                <h3>چشم‌انداز ما</h3>
+                                <p>تبدیل شدن به بزرگترین پلتفرم معرفی کسب‌وکار در شمال کشور و مرجع اصلی مردم برای پیدا
+                                    کردن خدمات</p>
+                            </div>
+                        </div>
+                        <div class="pixshow-mission-divider"></div>
+                        <div class="pixshow-mission-card">
+                            <div class="pixshow-mission-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="pixshow-mission-content">
+                                <h3>ارزش‌های ما</h3>
+                                <p>شفافیت، اعتماد، کیفیت و اصالت در تمام کسب‌وکارهای معرفی شده</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تیم ما -->
+                <div class="about-team">
+                    <div class="about-section-header">
+                        <i class="fas fa-users"></i>
+                        <h2>تیم PixShow</h2>
+                        <p>افرادی که پشت این پلتفرم هستند</p>
+                    </div>
+                    <div class="features-about-grid">
+                        <div class="feature-about-card team-member-card">
+                            <div class="feature-about-icon team-avatar-icon">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <h4>کامران فرامرزی</h4>
+                            <p class="team-role">مدیر عامل</p>
+                            <p>بنیان‌گذار و مدیر اجرایی PixShow</p>
+                            <div class="team-social-icons">
+                                <a href="#" class="team-icon-link"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="team-icon-link"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="team-icon-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                            <div class="feature-hover-effect"></div>
+                        </div>
+                        <div class="feature-about-card team-member-card">
+                            <div class="feature-about-icon team-avatar-icon">
+                                <i class="fas fa-pen-fancy"></i>
+                            </div>
+                            <h4>آراز محمدی</h4>
+                            <p class="team-role">مدیر تیم تولید محتوا</p>
+                            <p>استراتژیست محتوا و سئو</p>
+                            <div class="team-social-icons">
+                                <a href="#" class="team-icon-link"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="team-icon-link"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="team-icon-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                            <div class="feature-hover-effect"></div>
+                        </div>
+                        <div class="feature-about-card team-member-card">
+                            <div class="feature-about-icon team-avatar-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>الهه فرامرزی</h4>
+                            <p class="team-role">مدیر دیجیتال مارکتینگ</p>
+                            <p>متخصص بازاریابی دیجیتال و رشد</p>
+                            <div class="team-social-icons">
+                                <a href="#" class="team-icon-link"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="team-icon-link"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="team-icon-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                            <div class="feature-hover-effect"></div>
+                        </div>
+                        <div class="feature-about-card team-member-card">
+                            <div class="feature-about-icon team-avatar-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4>عرفان رحمتی</h4>
+                            <p class="team-role">مدیر فناوری اطلاعات</p>
+                            <p>توسعه‌دهنده ارشد و معمار سیستم</p>
+                            <div class="team-social-icons">
+                                <a href="#" class="team-icon-link"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="team-icon-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="team-icon-link"><i class="fas fa-envelope"></i></a>
+                            </div>
+                            <div class="feature-hover-effect"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA پایانی -->
+                <div class="pixshow-cta-wrapper">
+                    <div class="pixshow-cta-container">
+                        <div class="pixshow-cta-glow"></div>
+                        <div class="pixshow-cta-inner">
+                            <div class="pixshow-cta-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h3 class="pixshow-cta-title">آماده شروع هستید؟</h3>
+                            <p class="pixshow-cta-description">همین حالا کسب‌وکار خود را در PixShow ثبت کنید</p>
+                            <button class="pixshow-cta-button" id="startNowBtn">
+                                <span class="pixshow-cta-button-text">شروع کن</span>
+                                <i class="fas fa-arrow-left pixshow-cta-button-icon"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <button class="nav-item" data-tab="categories" onclick="window.location.href='category.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-th-large"></i>
+                </div>
+                <span>دسته‌ها</span>
+            </button>
+
+            <button class="nav-item" data-tab="explore" onclick="window.location.href='map.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-map"></i>
+                </div>
+                <span>اکتشاف</span>
+            </button>
+
+            <button class="nav-item" data-tab="home" onclick="window.location.href='index.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-home"></i>
+                </div>
+                <span>خانه</span>
+            </button>
+
+            <button class="nav-item" data-tab="pixpro" onclick="window.location.href='pixpro.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <span>پیکس پرو</span>
+            </button>
+
+            <button class="nav-item" data-tab="profile" onclick="window.location.href='profile.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <span>ناحیه کاربری</span>
+            </button>
+        </div>
+
+        <div class="sidebar" id="mainSidebar">
+            <div class="sidebar-header">
+                <div class="logo-side">
+                    <img src="assets/image/Logo-Type.png" alt="PixShow Logo">
+                </div>
+                <button class="close-sidebar" id="closeMainSidebar"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="sidebar-menu-item">
+                <button id="categoriesMoreBtn">
+                    <div class="item-content">
+                        <i class="fas fa-layer-group"></i>
+                        <span>دسته بندی ها</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </button>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="contact.html">
+                    <div class="item-content">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>تماس با ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-info-circle"></i>
+                        <span>درباره ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-blog"></i>
+                        <span>وبلاگ</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+
+            <!-- ========== گزینه‌های جدید برای صاحبان کسب و کار ========== -->
+            <div class="business-options-section">
+                <div class="business-options-divider">
+                    <span>صاحبان مشاغل</span>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="registerBusinessBtn">
+                        <div class="item-content">
+                            <i class="fas fa-store"></i>
+                            <span>ثبت کسب و کار</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="businessPanelBtn">
+                        <div class="item-content">
+                            <i class="fas fa-chart-line"></i>
+                            <span>ورود به پنل</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer-btns">
+                <button class="side-btn side-btn-outline" id="sidebarThemeBtn">
+                    <i class="fas fa-moon"></i> تغییر تم
+                </button>
+                <button class="side-btn side-btn-primary" id="loginSidebarBtn">
+                    <i class="fas fa-user-plus"></i> ثبت نام / ورود
+                </button>
+            </div>
+        </div>
+
+        <div class="second-sidebar" id="secondSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToMainBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-list-ul"></i> دسته‌بندی‌ها</h4>
+            </div>
+            <div class="category-list">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-utensils"></i>
+                        <span>غذا و خوراکی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-spa"></i>
+                        <span>خدمات زیبایی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>پزشکی و سلامت</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-hotel"></i>
+                        <span>اقامت و سفر</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-landmark"></i>
+                        <span>بیمه، املاک و حقوقی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-tools"></i>
+                        <span>خدمات و تعمیرات</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>آموزش</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-store"></i>
+                        <span>فروشگاه</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-car"></i>
+                        <span>خدمات خودرو</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-futbol"></i>
+                        <span>ورزش و سرگرمی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="third-sidebar" id="thirdSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToSecondBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-utensils"></i> غذا و خوراکی</h4>
+            </div>
+            <div class="category-list">
+                <a href="business-list.html" data-subcategory="رستوران"><i class="fas fa-utensils"></i> رستوران</a>
+                <a href="business-list.html" data-subcategory="فست فود"><i class="fas fa-hamburger"></i> فست فود</a>
+                <a href="business-list.html" data-subcategory="کافه و کافی شاپ"><i class="fas fa-mug-hot"></i> کافه و
+                    کافی شاپ</a>
+                <a href="business-list.html" data-subcategory="بستنی فروشی"><i class="fas fa-ice-cream"></i> بستنی
+                    فروشی</a>
+                <a href="business-list.html" data-subcategory="نانوایی"><i class="fas fa-bread-slice"></i> نانوایی</a>
+                <a href="business-list.html" data-subcategory="تهیه غذا و کترینگ"><i class="fas fa-utensils"></i> تهیه
+                    غذا و کترینگ</a>
+                <a href="business-list.html" data-subcategory="قنادی"><i class="fas fa-cake-candles"></i> قنادی</a>
+                <a href="business-list.html" data-subcategory="کله پزی"><i class="fas fa-drumstick-bite"></i> کله
+                    پزی</a>
+                <a href="business-list.html" data-subcategory="میوه فروشی"><i class="fas fa-apple-alt"></i> میوه
+                    فروشی</a>
+                <a href="business-list.html" data-subcategory="آش و حلیم فروشی"><i class="fas fa-utensil-spoon"></i> آش
+                    و حلیم فروشی</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="assets/js/page-manager.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/about.js"></script>
+</body>
+
+</html>

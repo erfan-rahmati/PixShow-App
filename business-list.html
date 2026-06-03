@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>دسته‌بندی‌ها | PixShow</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/business-list.css">
+
+</head>
+
+<body class="light">
+
+    <div class="mobile-app">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo-area">
+                    <img src="assets/image/Logo-Type.png" class="logo-text" alt="PixShow Logo">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="searchToggleBtn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn" id="menuToggleBtn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+            <div class="search-expandable" id="searchExpandable">
+                <div class="search-box">
+                    <input type="text" placeholder="جستجو در کسب و کارهای مازندران..." id="searchInput">
+                    <button class="icon-btn" id="searchExecBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- صفحه لیست کسب و کارها - کافه‌های مازندران -->
+            <div class="business-list-page">
+
+                <!-- مسیریابی (Breadcrumb) -->
+                <div class="business-breadcrumb">
+                    <div class="breadcrumb-items">
+                        <a href="index.html" class="breadcrumb-link">
+                            <i class="fas fa-home"></i>
+                            <span>خانه</span>
+                        </a>
+                        <i class="fas fa-chevron-left breadcrumb-sep"></i>
+                        <a href="category.html" class="breadcrumb-link">
+                            <i class="fas fa-th-large"></i>
+                            <span>دسته‌بندی‌ها</span>
+                        </a>
+                        <i class="fas fa-chevron-left breadcrumb-sep"></i>
+                        <a href="#" class="breadcrumb-link">
+                            <i class="fas fa-utensils"></i>
+                            <span>غذا و خوراکی</span>
+                        </a>
+                        <i class="fas fa-chevron-left breadcrumb-sep"></i>
+                        <span class="breadcrumb-current">
+                            <i class="fas fa-mug-hot"></i>
+                            <span>کافه</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- فیلترهای سریع (زیرمجموعه‌های کافه) -->
+                <div class="business-filters">
+                    <div class="filters-slider" id="filtersSlider">
+                        <button class="filter-chip active" data-filter="all">
+                            <i class="fas fa-th-large"></i> همه کافه‌ها
+                        </button>
+                        <button class="filter-chip" data-filter="specialty">
+                            <i class="fas fa-mug-hot"></i> کافه تخصصی
+                        </button>
+                        <button class="filter-chip" data-filter="traditional">
+                            <i class="fas fa-museum"></i> کافه سنتی
+                        </button>
+                        <button class="filter-chip" data-filter="modern">
+                            <i class="fas fa-building"></i> کافه مدرن
+                        </button>
+                        <button class="filter-chip" data-filter="garden">
+                            <i class="fas fa-tree"></i> کافه باغ
+                        </button>
+                        <button class="filter-chip" data-filter="rooftop">
+                            <i class="fas fa-city"></i> کافه روفتاپ
+                        </button>
+                        <button class="filter-chip" data-filter="study">
+                            <i class="fas fa-book"></i> کافه کتاب
+                        </button>
+                        <button class="filter-chip" data-filter="pet-friendly">
+                            <i class="fas fa-paw"></i> حیوان‌دوست
+                        </button>
+                    </div>
+                    <div class="filters-nav">
+                        <button class="filter-next" id="filterNext"><i class="fas fa-chevron-right"></i></button>
+                        <button class="filter-prev" id="filterPrev"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+
+                <!-- لیست کسب و کارها -->
+                <div class="business-list-container">
+                    <div class="business-list-header">
+                        <h3><i class="fas fa-store"></i> تمام کافه‌های مازندران</h3>
+                        <div class="business-sort">
+                            <span>مرتب‌سازی:</span>
+                            <select id="sortSelect">
+                                <option value="default">پیش‌فرض</option>
+                                <option value="rating">بالاترین امتیاز</option>
+                                <option value="popular">پربازدیدترین</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="business-list-grid" id="businessListGrid">
+                        <!-- کارت کسب و کار 1 - کافه تخصصی -->
+                        <div class="business-card-modern" data-category="specialty" data-city="آمل" data-rating="4.9"
+                            data-views="2100">
+                            <div class="business-card-image">
+                                <img src="assets/image/Tala-Banner.jpg" alt="کافه نور">
+                                <div class="business-card-badge">پیشنهادی</div>
+                                <button class="business-card-fav"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="business-card-content">
+                                <div class="business-card-header">
+                                    <h3 class="business-card-title">کافه نور</h3>
+                                    <div class="business-card-city">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>آمل</span>
+                                    </div>
+                                </div>
+                                <div class="business-card-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-score">4.9</span>
+                                    <span class="rating-count">(۲۱۰)</span>
+                                </div>
+
+                                <div class="business-card-tags">
+                                    <span class="business-tag">☕ قهوه اسپشیال</span>
+                                    <span class="business-tag">🌿 فضای آرام</span>
+                                    <span class="business-tag">📶 وای فای</span>
+                                </div>
+                                <div class="business-card-footer">
+                                    <div class="business-card-price">
+                                        <span>قیمت متوسط</span>
+                                        <strong>۶۰-۱۸۰ هزار تومان</strong>
+                                    </div>
+                                    <button class="business-card-btn"
+                                        onclick="window.location.href='business-detail.html?id=1'">
+                                        <span>مشاهده جزئیات</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- کارت کسب و کار 2 - کافه مدرن -->
+                        <div class="business-card-modern" data-category="modern" data-city="ساری" data-rating="4.8"
+                            data-views="1850">
+                            <div class="business-card-image">
+                                <img src="assets/image/Mobile-Banner.jpg" alt="کافه کارینی">
+                                <div class="business-card-badge">پربازدید</div>
+                                <button class="business-card-fav"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="business-card-content">
+                                <div class="business-card-header">
+                                    <h3 class="business-card-title">کافه کارینی</h3>
+                                    <div class="business-card-city">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>ساری</span>
+                                    </div>
+                                </div>
+                                <div class="business-card-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-score">4.8</span>
+                                    <span class="rating-count">(۱۸۵)</span>
+                                </div>
+                                <div class="business-card-tags">
+                                    <span class="business-tag">🎵 موسیقی زنده</span>
+                                    <span class="business-tag">🍰 کیک خانگی</span>
+                                    <span class="business-tag">📸 عکاسی</span>
+                                </div>
+                                <div class="business-card-footer">
+                                    <div class="business-card-price">
+                                        <span>قیمت متوسط</span>
+                                        <strong>۵۰-۱۵۰ هزار تومان</strong>
+                                    </div>
+                                    <button class="business-card-btn"
+                                        onclick="window.location.href='business-detail.html?id=1'">
+                                        <span>مشاهده جزئیات</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- کارت کسب و کار 3 - کافه سنتی -->
+                        <div class="business-card-modern" data-category="traditional" data-city="بابل" data-rating="4.7"
+                            data-views="1560">
+                            <div class="business-card-image">
+                                <img src="assets/image/Tala-Banner.jpg" alt="کافه تالار">
+                                <div class="business-card-badge">سنتی</div>
+                                <button class="business-card-fav"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="business-card-content">
+                                <div class="business-card-header">
+                                    <h3 class="business-card-title">کافه تالار</h3>
+                                    <div class="business-card-city">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>بابل</span>
+                                    </div>
+                                </div>
+                                <div class="business-card-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-score">4.7</span>
+                                    <span class="rating-count">(۱۵۶)</span>
+                                </div>
+                                <div class="business-card-tags">
+                                    <span class="business-tag">🏺 فضای سنتی</span>
+                                    <span class="business-tag">🍵 دمنوش</span>
+                                    <span class="business-tag">🪕 موسیقی محلی</span>
+                                </div>
+                                <div class="business-card-footer">
+                                    <div class="business-card-price">
+                                        <span>قیمت متوسط</span>
+                                        <strong>۸۰-۲۰۰ هزار تومان</strong>
+                                    </div>
+                                    <button class="business-card-btn"
+                                        onclick="window.location.href='business-detail.html?id=1'">
+                                        <span>مشاهده جزئیات</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- کارت کسب و کار 4 - کافه باغ -->
+                        <div class="business-card-modern" data-category="garden" data-city="نور" data-rating="4.9"
+                            data-views="2450">
+                            <div class="business-card-image">
+                                <img src="assets/image/Mobile-Banner.jpg" alt="کافه جنگل">
+                                <div class="business-card-badge">محبوب</div>
+                                <button class="business-card-fav"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="business-card-content">
+                                <div class="business-card-header">
+                                    <h3 class="business-card-title">کافه جنگل</h3>
+                                    <div class="business-card-city">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>نور</span>
+                                    </div>
+                                </div>
+                                <div class="business-card-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-score">4.9</span>
+                                    <span class="rating-count">(۲۴۵)</span>
+                                </div>
+                                <div class="business-card-tags">
+                                    <span class="business-tag">🌳 فضای طبیعی</span>
+                                    <span class="business-tag">🌱 ارگانیک</span>
+                                    <span class="business-tag">🦜 پرنده‌ها</span>
+                                </div>
+                                <div class="business-card-footer">
+                                    <div class="business-card-price">
+                                        <span>قیمت متوسط</span>
+                                        <strong>۷۰-۱۹۰ هزار تومان</strong>
+                                    </div>
+                                    <button class="business-card-btn"
+                                        onclick="window.location.href='business-detail.html?id=1'">
+                                        <span>مشاهده جزئیات</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- کارت کسب و کار 5 - کافه روفتاپ -->
+                        <div class="business-card-modern" data-category="rooftop" data-city="چالوس" data-rating="4.8"
+                            data-views="1920">
+                            <div class="business-card-image">
+                                <img src="assets/image/Tala-Banner.jpg" alt="کافه دریا">
+                                <div class="business-card-badge">چشمگیر</div>
+                                <button class="business-card-fav"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="business-card-content">
+                                <div class="business-card-header">
+                                    <h3 class="business-card-title">کافه دریا</h3>
+                                    <div class="business-card-city">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>چالوس</span>
+                                    </div>
+                                </div>
+                                <div class="business-card-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-score">4.8</span>
+                                    <span class="rating-count">(۱۹۲)</span>
+                                </div>
+                                <div class="business-card-tags">
+                                    <span class="business-tag">🌊 نمای دریا</span>
+                                    <span class="business-tag">🌅 غروب تماشایی</span>
+                                    <span class="business-tag">🪑 فضای لوکس</span>
+                                </div>
+                                <div class="business-card-footer">
+                                    <div class="business-card-price">
+                                        <span>قیمت متوسط</span>
+                                        <strong>۱۰۰-۲۵۰ هزار تومان</strong>
+                                    </div>
+                                    <button class="business-card-btn"
+                                        onclick="window.location.href='business-detail.html?id=1'">
+                                        <span>مشاهده جزئیات</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- کارت کسب و کار 6 - کافه کتاب -->
+                        <div class="business-card-modern" data-category="study" data-city="گرگان" data-rating="4.6"
+                            data-views="890">
+                            <div class="business-card-image">
+                                <img src="assets/image/Mobile-Banner.jpg" alt="کافه کتاب">
+                                <div class="business-card-badge">آرامش</div>
+                                <button class="business-card-fav"><i class="far fa-heart"></i></button>
+                            </div>
+                            <div class="business-card-content">
+                                <div class="business-card-header">
+                                    <h3 class="business-card-title">کافه کتاب</h3>
+                                    <div class="business-card-city">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>گرگان</span>
+                                    </div>
+                                </div>
+                                <div class="business-card-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-score">4.6</span>
+                                    <span class="rating-count">(۸۹)</span>
+                                </div>
+                                <div class="business-card-tags">
+                                    <span class="business-tag">📚 کتابخانه</span>
+                                    <span class="business-tag">💻 جای کار</span>
+                                    <span class="business-tag">🛋️ کاناپه</span>
+                                </div>
+                                <div class="business-card-footer">
+                                    <div class="business-card-price">
+                                        <span>قیمت متوسط</span>
+                                        <strong>۴۰-۱۲۰ هزار تومان</strong>
+                                    </div>
+                                    <button class="business-card-btn"
+                                        onclick="window.location.href='business-detail.html?id=1'">
+                                        <span>مشاهده جزئیات</span>
+                                        <i class="fas fa-arrow-left"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- دکمه بارگذاری بیشتر -->
+                    <div class="business-load-more">
+                        <button class="business-load-btn" id="loadMoreBusinessBtn">
+                            <span>بارگذاری بیشتر</span>
+                            <i class="fas fa-arrow-down"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <button class="nav-item" data-tab="categories" onclick="window.location.href='category.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-th-large"></i>
+                </div>
+                <span>دسته‌ها</span>
+            </button>
+
+            <button class="nav-item" data-tab="explore" onclick="window.location.href='map.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-map"></i>
+                </div>
+                <span>اکتشاف</span>
+            </button>
+
+            <button class="nav-item" data-tab="home" onclick="window.location.href='index.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-home"></i>
+                </div>
+                <span>خانه</span>
+            </button>
+
+            <button class="nav-item" data-tab="pixpro" onclick="window.location.href='pixpro.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <span>پیکس پرو</span>
+            </button>
+
+            <button class="nav-item" data-tab="profile" onclick="window.location.href='profile.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <span>ناحیه کاربری</span>
+            </button>
+        </div>
+
+        <div class="sidebar" id="mainSidebar">
+            <div class="sidebar-header">
+                <div class="logo-side">
+                    <img src="assets/image/Logo-Type.png" alt="PixShow Logo">
+                </div>
+                <button class="close-sidebar" id="closeMainSidebar"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="sidebar-menu-item">
+                <button id="categoriesMoreBtn">
+                    <div class="item-content">
+                        <i class="fas fa-layer-group"></i>
+                        <span>دسته بندی ها</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </button>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="contact.html">
+                    <div class="item-content">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>تماس با ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-info-circle"></i>
+                        <span>درباره ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-blog"></i>
+                        <span>وبلاگ</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+
+            <!-- ========== گزینه‌های جدید برای صاحبان کسب و کار ========== -->
+            <div class="business-options-section">
+                <div class="business-options-divider">
+                    <span>صاحبان مشاغل</span>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="registerBusinessBtn">
+                        <div class="item-content">
+                            <i class="fas fa-store"></i>
+                            <span>ثبت کسب و کار</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="businessPanelBtn">
+                        <div class="item-content">
+                            <i class="fas fa-chart-line"></i>
+                            <span>ورود به پنل</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer-btns">
+                <button class="side-btn side-btn-outline" id="sidebarThemeBtn">
+                    <i class="fas fa-moon"></i> تغییر تم
+                </button>
+                <button class="side-btn side-btn-primary" id="loginSidebarBtn">
+                    <i class="fas fa-user-plus"></i> ثبت نام / ورود
+                </button>
+            </div>
+        </div>
+
+        <div class="second-sidebar" id="secondSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToMainBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-list-ul"></i> دسته‌بندی‌ها</h4>
+            </div>
+            <div class="category-list">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-utensils"></i>
+                        <span>غذا و خوراکی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-spa"></i>
+                        <span>خدمات زیبایی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>پزشکی و سلامت</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-hotel"></i>
+                        <span>اقامت و سفر</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-landmark"></i>
+                        <span>بیمه، املاک و حقوقی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-tools"></i>
+                        <span>خدمات و تعمیرات</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>آموزش</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-store"></i>
+                        <span>فروشگاه</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-car"></i>
+                        <span>خدمات خودرو</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-futbol"></i>
+                        <span>ورزش و سرگرمی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="third-sidebar" id="thirdSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToSecondBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-utensils"></i> غذا و خوراکی</h4>
+            </div>
+            <div class="category-list">
+                <a href="business-list.html" data-subcategory="رستوران"><i class="fas fa-utensils"></i> رستوران</a>
+                <a href="business-list.html" data-subcategory="فست فود"><i class="fas fa-hamburger"></i> فست فود</a>
+                <a href="business-list.html" data-subcategory="کافه و کافی شاپ"><i class="fas fa-mug-hot"></i> کافه و
+                    کافی شاپ</a>
+                <a href="business-list.html" data-subcategory="بستنی فروشی"><i class="fas fa-ice-cream"></i> بستنی
+                    فروشی</a>
+                <a href="business-list.html" data-subcategory="نانوایی"><i class="fas fa-bread-slice"></i> نانوایی</a>
+                <a href="business-list.html" data-subcategory="تهیه غذا و کترینگ"><i class="fas fa-utensils"></i> تهیه
+                    غذا و کترینگ</a>
+                <a href="business-list.html" data-subcategory="قنادی"><i class="fas fa-cake-candles"></i> قنادی</a>
+                <a href="business-list.html" data-subcategory="کله پزی"><i class="fas fa-drumstick-bite"></i> کله
+                    پزی</a>
+                <a href="business-list.html" data-subcategory="میوه فروشی"><i class="fas fa-apple-alt"></i> میوه
+                    فروشی</a>
+                <a href="business-list.html" data-subcategory="آش و حلیم فروشی"><i class="fas fa-utensil-spoon"></i> آش
+                    و حلیم فروشی</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/page-manager.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/business-list.js"></script>
+</body>
+
+</html>

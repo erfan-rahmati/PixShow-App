@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>PixShow - پلتفرم معرفی کسب و کارهای مازندران</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- فقط کتابخانه نقشه نشان (Mapboxgl) -->
+    <link href="https://static.neshan.org/sdk/mapboxgl/v1.13.2/neshan-sdk/v1.1.5/index.css" rel="stylesheet"
+        type="text/css">
+    <script src="https://static.neshan.org/sdk/mapboxgl/v1.13.2/neshan-sdk/v1.1.5/index.js"
+        type="text/javascript"></script>
+</head>
+
+<body class="light">
+    <div class="mobile-app">
+
+        <div class="header">
+            <div class="header-top">
+                <div class="logo-area">
+                    <img src="assets/image/Logo-Type.png" class="logo-text" alt="PixShow Logo">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="searchToggleBtn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn" id="menuToggleBtn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+            <div class="search-expandable" id="searchExpandable">
+                <div class="search-box">
+                    <input type="text" placeholder="جستجو در کسب و کارهای مازندران..." id="searchInput">
+                    <button class="icon-btn" id="searchExecBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+
+            <!-- اسلایدر مدرن -->
+            <div class="custom-slider">
+                <div class="custom-slider-container">
+                    <div class="custom-slider-track" id="customSliderTrack">
+                        <div class="custom-slide">
+                            <img src="assets/image/Mobile-Banner.jpg" alt="اسلاید 1">
+                        </div>
+                        <div class="custom-slide">
+                            <img src="assets/image/Tala-Banner.jpg" alt="اسلاید 2">
+                        </div>
+                        <div class="custom-slide">
+                            <img src="assets/image/Mobile-Banner.jpg" alt="اسلاید 3">
+                        </div>
+                        <div class="custom-slide">
+                            <img src="assets/image/Tala-Banner.jpg" alt="اسلاید 4">
+                        </div>
+                    </div>
+                    <button class="custom-slider-btn custom-prev" id="customPrevBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="custom-slider-btn custom-next" id="customNextBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                </div>
+                <div class="custom-slider-dots" id="customSliderDots"></div>
+            </div>
+
+            <!-- دسته بندی های محبوب -->
+            <div class="popular-categories">
+                <div class="section-header">
+                    <div class="section-title">
+                        <div class="title-icon categories-icon">
+                            <i class="fas fa-th-large"></i>
+                        </div>
+                        <h2>دسته‌بندی‌های محبوب</h2>
+                    </div>
+                    <a href="#" class="see-all-link">
+                        <span>مشاهده همه</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="categories-grid">
+                    <a href="#" class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-mug-hot"></i>
+                        </div>
+                        <span class="category-name">کافی شاپ</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-pills"></i>
+                        </div>
+                        <span class="category-name">داروخانه</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <span class="category-name">آرایشگاه</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <span class="category-name">باشگاه ورزشی</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-hotel"></i>
+                        </div>
+                        <span class="category-name">اقامتگاه</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <span class="category-name">وکیل</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <span class="category-name">کارواش</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <span class="category-name">کلینیک زیبایی</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- بخش پیشنهاد شگفت انگیز -->
+            <div class="amazing-offer-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <div class="title-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h2>پیشنهاد شگفت‌انگیز</h2>
+                    </div>
+                    <a href="#" class="see-all-link">
+                        <span>مشاهده همه</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="offers-slider-wrapper">
+                    <div class="offers-slider-track" id="offersTrack">
+                        <!-- کارت پیشنهاد 1 -->
+                        <div class="offer-card">
+                            <div class="offer-badge">-۳۰٪</div>
+                            <div class="offer-image">
+                                <img src="assets/image/Tala-Banner.jpg" alt="رستوران">
+                                <div class="offer-overlay"></div>
+                            </div>
+                            <div class="offer-content">
+                                <div class="offer-category">
+                                    <i class="fas fa-utensils"></i>
+                                    <span>رستوران</span>
+                                </div>
+                                <h3 class="offer-title">رستوران دریایی آرزو</h3>
+                                <div class="offer-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>ساری، خیابان دریا</span>
+                                </div>
+                                <div class="offer-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-count">(۱۲۴ نظر)</span>
+                                </div>
+                                <div class="offer-price">
+                                    <span class="old-price">۲۵۰,۰۰۰ تومان</span>
+                                    <span class="new-price">۱۷۵,۰۰۰ تومان</span>
+                                </div>
+                                <button class="offer-btn">
+                                    <span>مشاهده کسب و کار</span>
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- کارت پیشنهاد 2 -->
+                        <div class="offer-card">
+                            <div class="offer-badge">ویژه</div>
+                            <div class="offer-image">
+                                <img src="assets/image/Mobile-Banner.jpg" alt="اقامتگاه">
+                                <div class="offer-overlay"></div>
+                            </div>
+                            <div class="offer-content">
+                                <div class="offer-category">
+                                    <i class="fas fa-hotel"></i>
+                                    <span>اقامتگاه</span>
+                                </div>
+                                <h3 class="offer-title">مجموعه اقامتی دلیران</h3>
+                                <div class="offer-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>نور، جنگل‌های لفور</span>
+                                </div>
+                                <div class="offer-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-count">(۲۱۰ نظر)</span>
+                                </div>
+                                <div class="offer-price">
+                                    <span class="old-price">۱,۲۰۰,۰۰۰ تومان</span>
+                                    <span class="new-price">۹۴۰,۰۰۰ تومان</span>
+                                </div>
+                                <button class="offer-btn">
+                                    <span>مشاهده کسب و کار</span>
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- کارت پیشنهاد 3 -->
+                        <div class="offer-card">
+                            <div class="offer-badge">Limited</div>
+                            <div class="offer-image">
+                                <img src="assets/image/Tala-Banner.jpg" alt="تور گردشگری">
+                                <div class="offer-overlay"></div>
+                            </div>
+                            <div class="offer-content">
+                                <div class="offer-category">
+                                    <i class="fas fa-tree"></i>
+                                    <span>تور طبیعت</span>
+                                </div>
+                                <h3 class="offer-title">تور گردشگری سبزکوه</h3>
+                                <div class="offer-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>رامسر، جاده الموت</span>
+                                </div>
+                                <div class="offer-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-count">(۹۸ نظر)</span>
+                                </div>
+                                <div class="offer-price">
+                                    <span class="old-price">۵۵۰,۰۰۰ تومان</span>
+                                    <span class="new-price">۴۲۰,۰۰۰ تومان</span>
+                                </div>
+                                <button class="offer-btn">
+                                    <span>مشاهده کسب و کار</span>
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- کارت پیشنهاد 4 -->
+                        <div class="offer-card">
+                            <div class="offer-badge">پیشنهاد لحظه‌ای</div>
+                            <div class="offer-image">
+                                <img src="assets/image/Mobile-Banner.jpg" alt="صنایع دستی">
+                                <div class="offer-overlay"></div>
+                            </div>
+                            <div class="offer-content">
+                                <div class="offer-category">
+                                    <i class="fas fa-hand-sparkles"></i>
+                                    <span>صنایع دستی</span>
+                                </div>
+                                <h3 class="offer-title">فروشگاه صنایع دستی مازرون</h3>
+                                <div class="offer-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>گرگان، بازار سنتی</span>
+                                </div>
+                                <div class="offer-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-count">(۶۳ نظر)</span>
+                                </div>
+                                <div class="offer-price">
+                                    <span class="old-price">۱۸۰,۰۰۰ تومان</span>
+                                    <span class="new-price">۱۲۰,۰۰۰ تومان</span>
+                                </div>
+                                <button class="offer-btn">
+                                    <span>مشاهده کسب و کار</span>
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="offers-slider-btn offers-prev-btn" id="offersPrevBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="offers-slider-btn offers-next-btn" id="offersNextBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                </div>
+
+                <div class="offers-dots" id="offersDots"></div>
+            </div>
+
+            <!-- بخش سفر به مازندران - جایگزین نقشه اصلی -->
+            <div class="map-cta-card" onclick="window.location.href='map.html'">
+                <div class="map-cta-bg"></div>
+                <div class="map-cta-content">
+                    <i class="fas fa-map-location-dot"></i>
+                    <h3>کشف کسب‌وکارهای مازندران روی نقشه</h3>
+                    <p>با نقشه هوشمند ما، کسب‌وکارهای محبوب هر شهر را پیدا کن</p>
+                    <div class="map-cta-stats">
+                        <span><i class="fas fa-city"></i> ۱۵ شهر</span>
+                        <span><i class="fas fa-store"></i> ۵۰۰+ کسب‌وکار</span>
+                        <span><i class="fas fa-users"></i> ۲۰۰۰+ کاربر فعال</span>
+                    </div>
+                    <button class="map-cta-btn">
+                        <span>مشاهده نقشه هوشمند</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- بخش نزدیک به من -->
+            <div class="nearby-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <div class="title-icon nearby-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+                        <h2>نزدیک به من</h2>
+                    </div>
+                    <button class="location-refresh-btn" id="refreshLocationBtn">
+                        <i class="fas fa-rotate-right"></i>
+                        <span>به‌روزرسانی</span>
+                    </button>
+                </div>
+
+                <!-- کارت وضعیت موقعیت مکانی -->
+                <div class="location-card" id="locationCard">
+                    <div class="location-status" id="locationStatus">
+                        <div class="location-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="location-text">
+                            <p id="locationMessage">در حال دریافت موقعیت مکانی...</p>
+                            <span id="locationDetail">لطفاً دسترسی به موقعیت را فعال کنید</span>
+                        </div>
+                        <button class="location-action-btn" id="locationActionBtn">
+                            <i class="fas fa-location-arrow"></i>
+                            فعال‌سازی
+                        </button>
+                    </div>
+                </div>
+
+                <!-- اسلایدر کسب‌وکارهای نزدیک -->
+                <div class="nearby-slider-container" id="nearbySliderContainer">
+                    <div class="nearby-header">
+                        <span class="nearby-title"><i class="fas fa-store"></i> کسب‌وکارهای نزدیک شما</span>
+                        <span class="nearby-count" id="nearbyCount">0 کسب‌وکار</span>
+                    </div>
+                    <div class="nearby-slider-track" id="nearbySliderTrack">
+                        <!-- کارت‌ها dynamically با JS ساخته می‌شوند -->
+                    </div>
+                    <div class="nearby-slider-nav">
+                        <button class="nearby-nav-btn nearby-prev" id="nearbyPrevBtn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <button class="nearby-nav-btn nearby-next" id="nearbyNextBtn">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- پیام خطا یا عدم دسترسی -->
+                <div class="location-error" id="locationError" style="display: none;">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <p>دسترسی به موقعیت مکانی امکان‌پذیر نیست</p>
+                    <button class="retry-location-btn" id="retryLocationBtn">تلاش مجدد</button>
+                </div>
+            </div>
+
+            <!-- بنر ثبت کسب و کار -->
+            <div class="business-banner">
+                <a href="#" id="addBusinessBanner" class="banner-link">
+                    <div class="banner-content">
+                        <div class="banner-text">
+                            <p class="banner-title">شما هم کسب‌وکارتون رو در PixShow ثبت کنید</p>
+                            <span class="banner-subtitle">به خانواده بزرگ PixShow بپیوندید</span>
+                        </div>
+                    </div>
+                    <div class="banner-store-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="banner-pulse"></div>
+                </a>
+            </div>
+
+            <!-- ========== فوتر صفحه اصلی ========== -->
+            <footer class="app-footer">
+                <div class="footer-content">
+                    <!-- لوگو و توضیحات -->
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <img src="assets/image/Logo-Type.png" class="logo-text" alt="PixShow Logo">
+                        </div>
+                        <p class="footer-desc">
+                            پلتفرم تخصصی معرفی کسب‌وکارهای برتر استان مازندران
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- لینک‌های سریع -->
+                    <div class="footer-links">
+                        <div class="footer-links-column">
+                            <h4>دسترسی سریع</h4>
+                            <ul>
+                                <li><a href="#">صفحه اصلی</a></li>
+                                <li><a href="#">دسته‌بندی‌ها</a></li>
+                                <li><a href="#">اکتشاف</a></li>
+                                <li><a href="#">پروفایل</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-links-column">
+                            <h4>ارتباط با ما</h4>
+                            <ul>
+                                <li><a href="#">تماس با ما</a></li>
+                                <li><a href="#">درباره ما</a></li>
+                                <li><a href="#">وبلاگ</a></li>
+                                <li><a href="#">پرسش‌های متداول</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-links-column">
+                            <h4>قوانین</h4>
+                            <ul>
+                                <li><a href="#">حریم خصوصی</a></li>
+                                <li><a href="#">شرایط استفاده</a></li>
+                                <li><a href="#">قوانین ثبت‌نام</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کپی‌رایت -->
+                <div class="footer-copyright">
+                    <p>© ۱۴۰۳ تمامی حقوق برای <strong>PixShow</strong> محفوظ است.</p>
+                </div>
+            </footer>
+        </div>
+
+        <div class="bottom-nav">
+            <button class="nav-item" data-tab="categories" onclick="window.location.href='category.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-th-large"></i>
+                </div>
+                <span>دسته‌ها</span>
+            </button>
+
+            <button class="nav-item" data-tab="explore" onclick="window.location.href='map.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-map"></i>
+                </div>
+                <span>اکتشاف</span>
+            </button>
+
+            <button class="nav-item active" data-tab="home" onclick="window.location.href='index.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-home"></i>
+                </div>
+                <span>خانه</span>
+            </button>
+
+            <button class="nav-item" data-tab="pixpro" onclick="window.location.href='pixpro.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <span>پیکس پرو</span>
+            </button>
+
+            <button class="nav-item" data-tab="profile" onclick="window.location.href='profile.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <span>ناحیه کاربری</span>
+            </button>
+        </div>
+
+        <div class="sidebar" id="mainSidebar">
+            <div class="sidebar-header">
+                <div class="logo-side">
+                    <img src="assets/image/Logo-Type.png" alt="PixShow Logo">
+                </div>
+                <button class="close-sidebar" id="closeMainSidebar"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="sidebar-menu-item">
+                <button id="categoriesMoreBtn">
+                    <div class="item-content">
+                        <i class="fas fa-layer-group"></i>
+                        <span>دسته بندی ها</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </button>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="contact.html">
+                    <div class="item-content">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>تماس با ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-info-circle"></i>
+                        <span>درباره ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-blog"></i>
+                        <span>وبلاگ</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+
+            <!-- ========== گزینه‌های جدید برای صاحبان کسب و کار ========== -->
+            <div class="business-options-section">
+                <div class="business-options-divider">
+                    <span>صاحبان مشاغل</span>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="registerBusinessBtn">
+                        <div class="item-content">
+                            <i class="fas fa-store"></i>
+                            <span>ثبت کسب و کار</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="businessPanelBtn">
+                        <div class="item-content">
+                            <i class="fas fa-chart-line"></i>
+                            <span>ورود به پنل</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer-btns">
+                <button class="side-btn side-btn-outline" id="sidebarThemeBtn">
+                    <i class="fas fa-moon"></i> تغییر تم
+                </button>
+                <button class="side-btn side-btn-primary" id="loginSidebarBtn">
+                    <i class="fas fa-user-plus"></i> ثبت نام / ورود
+                </button>
+            </div>
+        </div>
+
+        <div class="second-sidebar" id="secondSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToMainBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-list-ul"></i> دسته‌بندی‌ها</h4>
+            </div>
+            <div class="category-list">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-utensils"></i>
+                        <span>غذا و خوراکی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-spa"></i>
+                        <span>خدمات زیبایی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>پزشکی و سلامت</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-hotel"></i>
+                        <span>اقامت و سفر</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-landmark"></i>
+                        <span>بیمه، املاک و حقوقی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-tools"></i>
+                        <span>خدمات و تعمیرات</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>آموزش</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-store"></i>
+                        <span>فروشگاه</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-car"></i>
+                        <span>خدمات خودرو</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-futbol"></i>
+                        <span>ورزش و سرگرمی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="third-sidebar" id="thirdSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToSecondBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-utensils"></i> غذا و خوراکی</h4>
+            </div>
+            <div class="category-list">
+                <a href="#" data-subcategory="رستوران"><i class="fas fa-utensils"></i> رستوران</a>
+                <a href="#" data-subcategory="فست فود"><i class="fas fa-hamburger"></i> فست فود</a>
+                <a href="#" data-subcategory="کافه و کافی شاپ"><i class="fas fa-mug-hot"></i> کافه و کافی شاپ</a>
+                <a href="#" data-subcategory="بستنی فروشی"><i class="fas fa-ice-cream"></i> بستنی فروشی</a>
+                <a href="#" data-subcategory="نانوایی"><i class="fas fa-bread-slice"></i> نانوایی</a>
+                <a href="#" data-subcategory="تهیه غذا و کترینگ"><i class="fas fa-utensils"></i> تهیه غذا و کترینگ</a>
+                <a href="#" data-subcategory="قنادی"><i class="fas fa-cake-candles"></i> قنادی</a>
+                <a href="#" data-subcategory="کله پزی"><i class="fas fa-drumstick-bite"></i> کله پزی</a>
+                <a href="#" data-subcategory="میوه فروشی"><i class="fas fa-apple-alt"></i> میوه فروشی</a>
+                <a href="#" data-subcategory="آش و حلیم فروشی"><i class="fas fa-utensil-spoon"></i> آش و حلیم فروشی</a>
+            </div>
+        </div>
+
+        <script src="assets/js/page-manager.js"></script>
+        <script src="assets/js/script.js"></script>
+</body>
+
+</html>

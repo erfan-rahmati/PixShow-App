@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>PixShow - پلتفرم معرفی کسب و کارهای مازندران</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/business-panel.css">
+</head>
+
+<body class="light">
+    <div class="mobile-app">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo-area">
+                    <img src="assets/image/Logo-Type.png" class="logo-text" alt="PixShow Logo">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="searchToggleBtn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn" id="menuToggleBtn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+            <div class="search-expandable" id="searchExpandable">
+                <div class="search-box">
+                    <input type="text" placeholder="جستجو در کسب و کارهای مازندران..." id="searchInput">
+                    <button class="icon-btn" id="searchExecBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="business-panel-container" id="businessPanelContainer">
+                <!-- هدر با کاور -->
+                <div class="business-cover">
+                    <div class="business-cover-bg"></div>
+                    <button class="change-cover-btn" id="changeCoverBtn">
+                        <i class="fas fa-camera"></i> تغییر کاور
+                    </button>
+                </div>
+
+                <!-- لوگو و اطلاعات -->
+                <div class="business-logo-wrapper">
+                    <div class="business-logo">
+                        <i class="fas fa-store"></i>
+                        <button class="change-logo-btn" id="changeLogoBtn">
+                            <i class="fas fa-camera"></i>
+                        </button>
+                    </div>
+                    <h2 class="business-name" id="businessName">رستوران دریایی آرزو</h2>
+                    <p class="business-category" id="businessCategory">
+                        <i class="fas fa-utensils"></i> رستوران - غذای دریایی
+                    </p>
+                    <div class="business-status">
+                        <span class="status-badge active" id="statusBadge">
+                            <i class="fas fa-check-circle"></i> فعال
+                        </span>
+                        <button class="status-toggle" id="toggleStatusBtn">
+                            <i class="fas fa-power-off"></i> تغییر وضعیت
+                        </button>
+                    </div>
+                </div>
+
+                <!-- آمار سریع -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-eye"></i>
+                        <span class="stat-number" id="totalViews">۲۴۸</span>
+                        <span class="stat-label">بازدید کل</span>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-heart"></i>
+                        <span class="stat-number" id="totalFavorites">۱۲</span>
+                        <span class="stat-label">علاقه‌مندی</span>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-star"></i>
+                        <span class="stat-number" id="avgRating">۴.۸</span>
+                        <span class="stat-label">میانگین امتیاز</span>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-comment"></i>
+                        <span class="stat-number" id="totalReviews">۱۴۲</span>
+                        <span class="stat-label">نظرات</span>
+                    </div>
+                </div>
+
+                <!-- تب‌ها -->
+                <div class="panel-tabs">
+                    <button class="panel-tab active" data-tab="info">
+                        <i class="fas fa-info-circle"></i> اطلاعات
+                    </button>
+                    <button class="panel-tab" data-tab="address">
+                        <i class="fas fa-location-dot"></i> آدرس
+                    </button>
+                    <button class="panel-tab" data-tab="contact">
+                        <i class="fas fa-phone-alt"></i> اطلاعات تماس
+                    </button>
+                    <button class="panel-tab" data-tab="media">
+                        <i class="fas fa-images"></i> گالری
+                    </button>
+                    <button class="panel-tab" data-tab="hours">
+                        <i class="fas fa-clock"></i> ساعات کاری
+                    </button>
+                    <button class="panel-tab" data-tab="reviews">
+                        <i class="fas fa-comments"></i> نظرات
+                    </button>
+                    <button class="panel-tab" data-tab="analytics">
+                        <i class="fas fa-chart-line"></i> آمار
+                    </button>
+                </div>
+
+                <!-- تب اطلاعات -->
+                <div id="infoTab" class="tab-content active">
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-store"></i> اطلاعات کسب و کار</h3>
+                            <button class="edit-btn" id="editInfoBtn">
+                                <i class="fas fa-pen"></i> ویرایش
+                            </button>
+                        </div>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <label>نام کسب و کار</label>
+                                <p id="displayBusinessName">رستوران دریایی آرزو</p>
+                            </div>
+                            <div class="info-item">
+                                <label>شماره تماس</label>
+                                <p id="displayPhone">۰۱۱-۵۵۴۴۳۳۲۲</p>
+                            </div>
+                            <div class="info-item">
+                                <label>ایمیل</label>
+                                <p id="displayEmail">info@daryaei.com</p>
+                            </div>
+                            <div class="info-item">
+                                <label>وبسایت</label>
+                                <p id="displayWebsite">www.daryaei.com</p>
+                            </div>
+                            <div class="info-item full-width">
+                                <label>آدرس</label>
+                                <p id="displayAddress">مازندران، ساری، خیابان دریا، پلاک ۱۲</p>
+                            </div>
+                            <div class="info-item full-width">
+                                <label>توضیحات</label>
+                                <p id="displayDescription">بهترین رستوران دریایی در شمال کشور با فضایی دلنشین و غذاهای
+                                    تازه و
+                                    خوشمزه</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-tags"></i> دسته‌بندی و ویژگی‌ها</h3>
+                            <button class="edit-btn" id="editFeaturesBtn">
+                                <i class="fas fa-pen"></i> ویرایش
+                            </button>
+                        </div>
+                        <div class="features-list" id="featuresList">
+                            <span class="feature-badge"
+                                style="display: inline-block; background: rgba(0,82,212,0.1); padding: 6px 12px; border-radius: 20px; margin: 4px;">
+                                <i class="fas fa-wifi"></i> وای فای رایگان
+                            </span>
+                            <span class="feature-badge"
+                                style="display: inline-block; background: rgba(0,82,212,0.1); padding: 6px 12px; border-radius: 20px; margin: 4px;">
+                                <i class="fas fa-parking"></i> پارکینگ
+                            </span>
+                            <span class="feature-badge"
+                                style="display: inline-block; background: rgba(0,82,212,0.1); padding: 6px 12px; border-radius: 20px; margin: 4px;">
+                                <i class="fas fa-music"></i> موسیقی زنده
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تب آدرس -->
+                <div id="addressTab" class="tab-content">
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-location-dot"></i> آدرس کسب و کار</h3>
+                            <button class="edit-btn" id="editAddressBtn">
+                                <i class="fas fa-pen"></i> ویرایش
+                            </button>
+                        </div>
+                        <div class="address-display">
+                            <div class="info-item full-width">
+                                <label>آدرس متنی</label>
+                                <p id="displayAddressText">
+                                <div businessData.addressText="businessData.addressText"></div>
+                                </p>
+                            </div>
+                            <div class="info-item full-width" style="margin-top: 16px;">
+                                <label>موقعیت مکانی روی نقشه</label>
+                                <div id="businessLocationMap"
+                                    style="height: 220px; width: 100%; background: #e2e8f0; border-radius: 16px; margin-top: 8px;">
+                                </div>
+                                <button class="modal-btn-outline" id="viewOnMapBtn" style="margin-top: 12px; padding: 8px; font-size: 12px; width: 100%; background: linear-gradient(135deg, #0052D4, #4364F7);
+    border: none;
+    padding: 12px;
+    color: white;
+    border-radius: 12px;">
+                                    <i class="fas fa-external-link-alt"></i> مشاهده روی نقشه بزرگ
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تب اطلاعات تماس -->
+                <div id="contactTab" class="tab-content">
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-phone-alt"></i> اطلاعات تماس</h3>
+                            <button class="edit-btn" id="editContactBtn">
+                                <i class="fas fa-pen"></i> ویرایش
+                            </button>
+                        </div>
+                        <div class="contact-info-display">
+                            <div class="info-item">
+                                <label>شماره تلفن</label>
+                                <p id="displayPhoneContact">۰۱۱-۵۵۴۴۳۳۲۲</p>
+                            </div>
+                            <div class="info-item">
+                                <label>شماره موبایل</label>
+                                <p id="displayMobileContact">۰۹۱۲۳۴۵۶۷۸۹</p>
+                            </div>
+                            <div class="info-item full-width">
+                                <label>ایمیل</label>
+                                <p id="displayEmailContact">info@daryaei.com</p>
+                            </div>
+                            <div class="info-item full-width">
+                                <label>وبسایت</label>
+                                <p id="displayWebsiteContact">www.daryaei.com</p>
+                            </div>
+                            <div class="info-item full-width" style="margin-top: 16px;">
+                                <label>شبکه‌های اجتماعی</label>
+                                <div class="social-links-edit"
+                                    style="display: flex; gap: 12px; margin-top: 8px; flex-wrap: wrap;">
+                                    <a href="#" class="social-link instagram"
+                                        style="display: inline-flex; align-items: center; gap: 6px; background: rgba(0,82,212,0.1); padding: 6px 12px; border-radius: 20px; text-decoration: none; color: #0052D4;">
+                                        <i class="fab fa-instagram"></i> اینستاگرام
+                                    </a>
+                                    <a href="#" class="social-link telegram"
+                                        style="display: inline-flex; align-items: center; gap: 6px; background: rgba(0,82,212,0.1); padding: 6px 12px; border-radius: 20px; text-decoration: none; color: #0052D4;">
+                                        <i class="fab fa-telegram"></i> تلگرام
+                                    </a>
+                                    <a href="#" class="social-link whatsapp"
+                                        style="display: inline-flex; align-items: center; gap: 6px; background: rgba(0,82,212,0.1); padding: 6px 12px; border-radius: 20px; text-decoration: none; color: #0052D4;">
+                                        <i class="fab fa-whatsapp"></i> واتساپ
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تب گالری -->
+                <div id="mediaTab" class="tab-content">
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-images"></i> گالری تصاویر</h3>
+                            <button class="add-btn" id="addMediaBtn">
+                                <i class="fas fa-plus"></i> افزودن
+                            </button>
+                        </div>
+                        <div class="media-grid" id="mediaGrid">
+                            <div class="media-item">
+                                <img src="assets/image/Mobile-Banner.jpg" alt="تصویر 1">
+                                <div class="media-overlay">
+                                    <button class="delete-media">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="media-item">
+                                <img src="assets/image/Tala-Banner.jpg" alt="تصویر 2">
+                                <div class="media-overlay">
+                                    <button class="delete-media">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="media-item">
+                                <img src="assets/image/Mobile-Banner.jpg" alt="تصویر 3">
+                                <div class="media-overlay">
+                                    <button class="delete-media">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-video"></i> ویدیوها</h3>
+                            <button class="add-btn" id="addVideoBtn">
+                                <i class="fas fa-plus"></i> افزودن
+                            </button>
+                        </div>
+                        <div class="media-grid" id="videoGrid">
+                            <div class="media-item">
+                                <video src="assets/videos/sample.mp4"
+                                    style="width:100%; height:100%; object-fit:cover;"></video>
+                                <div class="media-overlay">
+                                    <button class="delete-media">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تب ساعات کاری -->
+                <div id="hoursTab" class="tab-content">
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-clock"></i> ساعات کاری</h3>
+                            <button class="edit-btn" id="editHoursBtn">
+                                <i class="fas fa-pen"></i> ویرایش
+                            </button>
+                        </div>
+                        <div class="hours-list" id="hoursList">
+                            <div class="hour-item">
+                                <span class="hour-day">شنبه - چهارشنبه</span>
+                                <span class="hour-time">۹:۰۰ - ۲۳:۰۰</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="hour-day">پنجشنبه</span>
+                                <span class="hour-time">۹:۰۰ - ۲۴:۰۰</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="hour-day">جمعه</span>
+                                <span class="hour-time">۱۰:۰۰ - ۲۳:۰۰</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تب نظرات -->
+                <div id="reviewsTab" class="tab-content">
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-comments"></i> نظرات کاربران</h3>
+                            <div class="review-summary">
+                                <span style="font-size: 12px; color: #64748b;">میانگین: <strong
+                                        style="color:#0052D4;">۴.۸</strong></span>
+                            </div>
+                        </div>
+                        <div id="reviewsList">
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <span class="reviewer-name">علی محمدی</span>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <p class="review-text">قهوه بسیار عالی و فضای فوق‌العاده دنج. حتماً دوباره میام</p>
+                                <span class="review-date">۲۵ فروردین ۱۴۰۳</span>
+                                <div class="review-actions">
+                                    <button class="reply-btn"><i class="fas fa-reply"></i> پاسخ</button>
+                                    <button class="delete-review-btn"><i class="fas fa-trash"></i> حذف</button>
+                                </div>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <span class="reviewer-name">سارا احمدی</span>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star-half-alt"></i>
+                                    </div>
+                                </div>
+                                <p class="review-text">کیک شکلاتی بسیار خوشمزه بود. کادر بسیار خوش برخورد. پیشنهاد میکنم
+                                </p>
+                                <span class="review-date">۱۸ فروردین ۱۴۰۳</span>
+                                <div class="review-actions">
+                                    <button class="reply-btn"><i class="fas fa-reply"></i> پاسخ</button>
+                                    <button class="delete-review-btn"><i class="fas fa-trash"></i> حذف</button>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="edit-btn" id="loadMoreReviewsBtn"
+                            style="width:100%; margin-top:16px; justify-content:center;">
+                            بارگذاری بیشتر <i class="fas fa-arrow-down"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- تب آمار -->
+                <div id="analyticsTab" class="tab-content">
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-chart-line"></i> آمار بازدید</h3>
+                            <select id="analyticsPeriod"
+                                style="background: rgba(0,82,212,0.1); border: none; padding: 6px 12px; border-radius: 20px;">
+                                <option value="week">هفته جاری</option>
+                                <option value="month">ماه جاری</option>
+                                <option value="year">سال جاری</option>
+                            </select>
+                        </div>
+                        <div class="chart-container" style="padding: 20px 0;">
+                            <div
+                                style="display: flex; justify-content: space-around; align-items: flex-end; height: 200px;">
+                                <div style="text-align: center; flex: 1;">
+                                    <div
+                                        style="height: 45px; width: 30px; background: linear-gradient(135deg, #0052D4, #4364F7); border-radius: 8px 8px 4px 4px; margin: 0 auto;">
+                                    </div>
+                                    <span style="font-size: 11px; margin-top: 8px; display: block;">شنبه</span>
+                                </div>
+                                <div style="text-align: center; flex: 1;">
+                                    <div
+                                        style="height: 62px; width: 30px; background: linear-gradient(135deg, #0052D4, #4364F7); border-radius: 8px 8px 4px 4px; margin: 0 auto;">
+                                    </div>
+                                    <span style="font-size: 11px; margin-top: 8px; display: block;">یکشنبه</span>
+                                </div>
+                                <div style="text-align: center; flex: 1;">
+                                    <div
+                                        style="height: 38px; width: 30px; background: linear-gradient(135deg, #0052D4, #4364F7); border-radius: 8px 8px 4px 4px; margin: 0 auto;">
+                                    </div>
+                                    <span style="font-size: 11px; margin-top: 8px; display: block;">دوشنبه</span>
+                                </div>
+                                <div style="text-align: center; flex: 1;">
+                                    <div
+                                        style="height: 54px; width: 30px; background: linear-gradient(135deg, #0052D4, #4364F7); border-radius: 8px 8px 4px 4px; margin: 0 auto;">
+                                    </div>
+                                    <span style="font-size: 11px; margin-top: 8px; display: block;">سه‌شنبه</span>
+                                </div>
+                                <div style="text-align: center; flex: 1;">
+                                    <div
+                                        style="height: 71px; width: 30px; background: linear-gradient(135deg, #0052D4, #4364F7); border-radius: 8px 8px 4px 4px; margin: 0 auto;">
+                                    </div>
+                                    <span style="font-size: 11px; margin-top: 8px; display: block;">چهارشنبه</span>
+                                </div>
+                                <div style="text-align: center; flex: 1;">
+                                    <div
+                                        style="height: 89px; width: 30px; background: linear-gradient(135deg, #0052D4, #4364F7); border-radius: 8px 8px 4px 4px; margin: 0 auto;">
+                                    </div>
+                                    <span style="font-size: 11px; margin-top: 8px; display: block;">پنجشنبه</span>
+                                </div>
+                                <div style="text-align: center; flex: 1;">
+                                    <div
+                                        style="height: 93px; width: 30px; background: linear-gradient(135deg, #0052D4, #4364F7); border-radius: 8px 8px 4px 4px; margin: 0 auto;">
+                                    </div>
+                                    <span style="font-size: 11px; margin-top: 8px; display: block;">جمعه</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- دکمه خروج -->
+                <button class="logout-panel-btn" id="logoutPanelBtn">
+                    <i class="fas fa-sign-out-alt"></i> خروج از پنل
+                </button>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <button class="nav-item" data-tab="categories" onclick="window.location.href='category.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-th-large"></i>
+                </div>
+                <span>دسته‌ها</span>
+            </button>
+
+            <button class="nav-item" data-tab="explore" onclick="window.location.href='map.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-map"></i>
+                </div>
+                <span>اکتشاف</span>
+            </button>
+
+            <button class="nav-item" data-tab="home" onclick="window.location.href='index.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-home"></i>
+                </div>
+                <span>خانه</span>
+            </button>
+
+            <button class="nav-item" data-tab="pixpro" onclick="window.location.href='pixpro.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <span>پیکس پرو</span>
+            </button>
+
+            <button class="nav-item active" data-tab="profile" onclick="window.location.href='profile.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <span>پنل من</span>
+            </button>
+        </div>
+
+        <div class="sidebar" id="mainSidebar">
+            <div class="sidebar-header">
+                <div class="logo-side">
+                    <img src="assets/image/Logo-Type.png" alt="PixShow Logo">
+                </div>
+                <button class="close-sidebar" id="closeMainSidebar"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="sidebar-menu-item">
+                <button id="categoriesMoreBtn">
+                    <div class="item-content">
+                        <i class="fas fa-layer-group"></i>
+                        <span>دسته بندی ها</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </button>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="contact.html">
+                    <div class="item-content">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>تماس با ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-info-circle"></i>
+                        <span>درباره ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-blog"></i>
+                        <span>وبلاگ</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+
+            <!-- ========== گزینه‌های جدید برای صاحبان کسب و کار ========== -->
+            <div class="business-options-section">
+                <div class="business-options-divider">
+                    <span>صاحبان مشاغل</span>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="registerBusinessBtn">
+                        <div class="item-content">
+                            <i class="fas fa-store"></i>
+                            <span>ثبت کسب و کار</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="businessPanelBtn">
+                        <div class="item-content">
+                            <i class="fas fa-chart-line"></i>
+                            <span>ورود به پنل</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer-btns">
+                <button class="side-btn side-btn-outline" id="sidebarThemeBtn">
+                    <i class="fas fa-moon"></i> تغییر تم
+                </button>
+                <button class="side-btn side-btn-primary" id="loginSidebarBtn">
+                    <i class="fas fa-user-plus"></i> ثبت نام / ورود
+                </button>
+            </div>
+        </div>
+
+        <div class="second-sidebar" id="secondSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToMainBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-list-ul"></i> دسته‌بندی‌ها</h4>
+            </div>
+            <div class="category-list">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-utensils"></i>
+                        <span>غذا و خوراکی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-spa"></i>
+                        <span>خدمات زیبایی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>پزشکی و سلامت</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-hotel"></i>
+                        <span>اقامت و سفر</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-landmark"></i>
+                        <span>بیمه، املاک و حقوقی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-tools"></i>
+                        <span>خدمات و تعمیرات</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>آموزش</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-store"></i>
+                        <span>فروشگاه</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-car"></i>
+                        <span>خدمات خودرو</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-futbol"></i>
+                        <span>ورزش و سرگرمی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="third-sidebar" id="thirdSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToSecondBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-utensils"></i> غذا و خوراکی</h4>
+            </div>
+            <div class="category-list">
+                <a href="#" data-subcategory="رستوران"><i class="fas fa-utensils"></i> رستوران</a>
+                <a href="#" data-subcategory="فست فود"><i class="fas fa-hamburger"></i> فست فود</a>
+                <a href="#" data-subcategory="کافه و کافی شاپ"><i class="fas fa-mug-hot"></i> کافه و کافی شاپ</a>
+                <a href="#" data-subcategory="بستنی فروشی"><i class="fas fa-ice-cream"></i> بستنی فروشی</a>
+                <a href="#" data-subcategory="نانوایی"><i class="fas fa-bread-slice"></i> نانوایی</a>
+                <a href="#" data-subcategory="تهیه غذا و کترینگ"><i class="fas fa-utensils"></i> تهیه غذا و کترینگ</a>
+                <a href="#" data-subcategory="قنادی"><i class="fas fa-cake-candles"></i> قنادی</a>
+                <a href="#" data-subcategory="کله پزی"><i class="fas fa-drumstick-bite"></i> کله پزی</a>
+                <a href="#" data-subcategory="میوه فروشی"><i class="fas fa-apple-alt"></i> میوه فروشی</a>
+                <a href="#" data-subcategory="آش و حلیم فروشی"><i class="fas fa-utensil-spoon"></i> آش و حلیم فروشی</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/business-panel.js"></script>
+</body>
+
+
+</html>

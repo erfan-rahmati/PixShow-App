@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>دسته‌بندی‌ها | PixShow</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/blog.css">
+
+</head>
+
+<body class="light">
+    <div class="mobile-app">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo-area">
+                    <img src="assets/image/Logo-Type.png" class="logo-text" alt="PixShow Logo">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="searchToggleBtn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn" id="menuToggleBtn"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+            <div class="search-expandable" id="searchExpandable">
+                <div class="search-box">
+                    <input type="text" placeholder="جستجو در کسب و کارهای مازندران..." id="searchInput">
+                    <button class="icon-btn" id="searchExecBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="blog-container">
+                <!-- مسیریابی -->
+                <nav class="blog-breadcrumb">
+                    <div class="breadcrumb-list">
+                        <a href="index.html" class="breadcrumb-link"><i class="fas fa-home"></i> خانه</a>
+                        <i class="fas fa-chevron-left breadcrumb-sep"></i>
+                        <span class="breadcrumb-current"><i class="fas fa-blog"></i> مجله PixShow</span>
+                    </div>
+                </nav>
+
+                <!-- عنوان صفحه -->
+                <div class="blog-header">
+                    <h1 class="blog-title">مجله PixShow</h1>
+                </div>
+
+                <!-- مقاله اصلی (بزرگ) -->
+                <div class="featured-article">
+                    <div class="featured-card" onclick="window.location.href='article-detail.html?id=1'">
+                        <div class="featured-image">
+                            <img src="assets/image/blog-1.jpg" alt="مقاله اصلی">
+                        </div>
+                        <div class="featured-content">
+                            <h2 class="featured-title">۱۰ راهکار طلایی برای رشد کسب‌وکارهای محلی در مازندران</h2>
+                            <p class="featured-excerpt">با این استراتژی‌های عملی، کسب‌وکار خود را در مازندران متحول کنید
+                                و به
+                                درآمد پایدار برسید...</p>
+                            <div class="featured-meta">
+                                <div class="meta-info">
+                                    <span><i class="fas fa-calendar-alt"></i> ۲۵ فروردین ۱۴۰۳</span>
+                                    <span><i class="fas fa-clock"></i> ۸ دقیقه مطالعه</span>
+                                    <span><i class="fas fa-eye"></i> ۲,۴۵۰ بازدید</span>
+                                </div>
+                                <div class="read-more">مطالعه بیشتر <i class="fas fa-arrow-left"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- پربازدیدترین مقالات -->
+                <div class="trending-section">
+                    <div class="trending-header">
+                        <i class="fas fa-fire"></i>
+                        <h2>پربازدیدترین مقالات</h2>
+                    </div>
+                    <div class="trending-list">
+                        <div class="trending-item" onclick="window.location.href='article-detail.html?id=2'">
+                            <div class="trending-image">
+                                <img src="assets/image/blog-2.jpg" alt="مقاله 1">
+                            </div>
+                            <div class="trending-content">
+                                <div class="trending-title">بیو برای پیج مژه‌ کار + ۴۰ نمونه بیو برای مژه کار</div>
+                                <div class="trending-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> ۱۸ فروردین ۱۴۰۳</span>
+                                    <span><i class="fas fa-eye"></i> ۳,۲۰۰ بازدید</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trending-item" onclick="window.location.href='article-detail.html?id=3'">
+                            <div class="trending-image">
+                                <img src="assets/image/blog-3.jpg" alt="مقاله 2">
+                            </div>
+                            <div class="trending-content">
+                                <div class="trending-title">۱۰۰ ایده اسم برای پیج کاری اینستاگرام</div>
+                                <div class="trending-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> ۱۰ فروردین ۱۴۰۳</span>
+                                    <span><i class="fas fa-eye"></i> ۲,۸۰۰ بازدید</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trending-item" onclick="window.location.href='article-detail.html?id=4'">
+                            <div class="trending-image">
+                                <img src="assets/image/blog-2.jpg" alt="مقاله 3">
+                            </div>
+                            <div class="trending-content">
+                                <div class="trending-title">اسم برای پیج اکسسوری بدلیجات (۲۰۰ اسم خاص و لاکچری)</div>
+                                <div class="trending-meta">
+                                    <span><i class="fas fa-calendar-alt"></i> ۲ فروردین ۱۴۰۳</span>
+                                    <span><i class="fas fa-eye"></i> ۲,۱۰۰ بازدید</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- اسلایدر مقالات جدید -->
+                <div class="articles-slider-section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-star"></i> مقالات تازه منتشر شده</h2>
+                        <div class="read-more">مشاهده همه <i class="fas fa-arrow-left"></i></div>
+                    </div>
+                    <div class="slider-container">
+                        <div class="articles-slider" id="articlesSlider">
+                            <div class="slider-card" onclick="window.location.href='article-detail.html?id=8'">
+                                <div class="slider-image"><img src="assets/image/blog-8.jpg" alt="مقاله">
+                                </div>
+                                <div class="slider-content">
+                                    <div class="slider-title">آموزش سئو محلی برای کسب‌وکارها</div>
+                                    <div class="slider-date"><i class="fas fa-calendar-alt"></i> ۲۵ فروردین</div>
+                                </div>
+                            </div>
+                            <div class="slider-card" onclick="window.location.href='article-detail.html?id=9'">
+                                <div class="slider-image"><img src="assets/image/blog-7.jpg" alt="مقاله">
+                                </div>
+                                <div class="slider-content">
+                                    <div class="slider-title">فرصت‌های سرمایه‌گذاری در گردشگری مازندران</div>
+                                    <div class="slider-date"><i class="fas fa-calendar-alt"></i> ۲۰ فروردین</div>
+                                </div>
+                            </div>
+                            <div class="slider-card" onclick="window.location.href='article-detail.html?id=10'">
+                                <div class="slider-image"><img src="assets/image/blog-8.jpg" alt="مقاله">
+                                </div>
+                                <div class="slider-content">
+                                    <div class="slider-title">۵ استراتژی افزایش فروش در کسب‌وکارهای محلی</div>
+                                    <div class="slider-date"><i class="fas fa-calendar-alt"></i> ۱۵ فروردین</div>
+                                </div>
+                            </div>
+                            <div class="slider-card" onclick="window.location.href='article-detail.html?id=11'">
+                                <div class="slider-image"><img src="assets/image/blog-7.jpg" alt="مقاله">
+                                </div>
+                                <div class="slider-content">
+                                    <div class="slider-title">چگونه مشتریان وفادار جذب کنیم؟</div>
+                                    <div class="slider-date"><i class="fas fa-calendar-alt"></i> ۱۰ فروردین</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- جدیدترین مقالات (گرید) -->
+                <div class="articles-grid">
+                    <div class="article-card" onclick="window.location.href='article-detail.html?id=5'">
+                        <div class="article-image">
+                            <img src="assets/image/blog-44.jpg" alt="مقاله 1">
+                        </div>
+                        <div class="article-content">
+                            <h3 class="article-title">راهنمای جامع بازاریابی اینستاگرامی برای کسب‌وکارهای شمال</h3>
+                            <p class="article-excerpt">با این تکنیک‌های پیشرفته، فروش خود را از طریق اینستاگرام تا ۳۰۰٪
+                                افزایش
+                                دهید...</p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-calendar-alt"></i> ۲۵ فروردین ۱۴۰۳</span>
+                                <span class="read-more">مشاهده <i class="fas fa-arrow-left"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-card" onclick="window.location.href='article-detail.html?id=6'">
+                        <div class="article-image">
+                            <img src="assets/image/blog-5.jpg" alt="مقاله 2">
+                        </div>
+                        <div class="article-content">
+                            <h3 class="article-title">چگونه یک استارتاپ موفق در صنعت گردشگری مازندران راه‌اندازی کنیم؟
+                            </h3>
+                            <p class="article-excerpt">از ایده تا اجرا، هر آنچه برای راه‌اندازی استارتاپ در مازندران
+                                نیاز
+                                دارید...</p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-calendar-alt"></i> ۱۸ فروردین ۱۴۰۳</span>
+                                <span class="read-more">مشاهده <i class="fas fa-arrow-left"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-card" onclick="window.location.href='article-detail.html?id=7'">
+                        <div class="article-image">
+                            <img src="assets/image/blog-6.jpg" alt="مقاله 3">
+                        </div>
+                        <div class="article-content">
+                            <h3 class="article-title">۷ اشتباه رایج در برندینگ کسب‌وکارهای محلی و راه‌های رفع آن</h3>
+                            <p class="article-excerpt">از این اشتباهات مرگبار دوری کنید و برند خود را به سطح جهانی
+                                برسانید...
+                            </p>
+                            <div class="article-meta">
+                                <span><i class="fas fa-calendar-alt"></i> ۱۰ فروردین ۱۴۰۳</span>
+                                <span class="read-more">مشاهده <i class="fas fa-arrow-left"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- دکمه بارگذاری بیشتر -->
+                <div class="load-more">
+                    <button class="load-more-btn" id="loadMoreBtn">
+                        <span>بارگذاری بیشتر</span> <i class="fas fa-arrow-down"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <button class="nav-item" data-tab="categories" onclick="window.location.href='category.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-th-large"></i>
+                </div>
+                <span>دسته‌ها</span>
+            </button>
+
+            <button class="nav-item" data-tab="explore" onclick="window.location.href='map.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-map"></i>
+                </div>
+                <span>اکتشاف</span>
+            </button>
+
+            <button class="nav-item" data-tab="home" onclick="window.location.href='index.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-home"></i>
+                </div>
+                <span>خانه</span>
+            </button>
+
+            <button class="nav-item" data-tab="pixpro" onclick="window.location.href='pixpro.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <span>پیکس پرو</span>
+            </button>
+
+            <button class="nav-item" data-tab="profile" onclick="window.location.href='profile.html'">
+                <div class="nav-icon-wrapper">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <span>ناحیه کاربری</span>
+            </button>
+        </div>
+
+        <div class="sidebar" id="mainSidebar">
+            <div class="sidebar-header">
+                <div class="logo-side">
+                    <img src="assets/image/Logo-Type.png" alt="PixShow Logo">
+                </div>
+                <button class="close-sidebar" id="closeMainSidebar"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="sidebar-menu-item">
+                <button id="categoriesMoreBtn">
+                    <div class="item-content">
+                        <i class="fas fa-layer-group"></i>
+                        <span>دسته بندی ها</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </button>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="contact.html">
+                    <div class="item-content">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>تماس با ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-info-circle"></i>
+                        <span>درباره ما</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+            <div class="sidebar-menu-item">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-blog"></i>
+                        <span>وبلاگ</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+
+            <!-- ========== گزینه‌های جدید برای صاحبان کسب و کار ========== -->
+            <div class="business-options-section">
+                <div class="business-options-divider">
+                    <span>صاحبان مشاغل</span>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="registerBusinessBtn">
+                        <div class="item-content">
+                            <i class="fas fa-store"></i>
+                            <span>ثبت کسب و کار</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+                <div class="sidebar-menu-item business-menu-item">
+                    <button id="businessPanelBtn">
+                        <div class="item-content">
+                            <i class="fas fa-chart-line"></i>
+                            <span>ورود به پنل</span>
+                        </div>
+                        <i class="fas fa-chevron-left chevron-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer-btns">
+                <button class="side-btn side-btn-outline" id="sidebarThemeBtn">
+                    <i class="fas fa-moon"></i> تغییر تم
+                </button>
+                <button class="side-btn side-btn-primary" id="loginSidebarBtn">
+                    <i class="fas fa-user-plus"></i> ثبت نام / ورود
+                </button>
+            </div>
+        </div>
+
+        <div class="second-sidebar" id="secondSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToMainBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-list-ul"></i> دسته‌بندی‌ها</h4>
+            </div>
+            <div class="category-list">
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-utensils"></i>
+                        <span>غذا و خوراکی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-spa"></i>
+                        <span>خدمات زیبایی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>پزشکی و سلامت</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-hotel"></i>
+                        <span>اقامت و سفر</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-landmark"></i>
+                        <span>بیمه، املاک و حقوقی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-tools"></i>
+                        <span>خدمات و تعمیرات</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>آموزش</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-store"></i>
+                        <span>فروشگاه</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-car"></i>
+                        <span>خدمات خودرو</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+                <a href="#">
+                    <div class="item-content">
+                        <i class="fas fa-futbol"></i>
+                        <span>ورزش و سرگرمی</span>
+                    </div>
+                    <i class="fas fa-chevron-left chevron-icon"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="third-sidebar" id="thirdSidebar">
+            <div class="second-header">
+                <button class="back-btn" id="backToSecondBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h4><i class="fas fa-utensils"></i> غذا و خوراکی</h4>
+            </div>
+            <div class="category-list">
+                <a href="business-list.html" data-subcategory="رستوران"><i class="fas fa-utensils"></i> رستوران</a>
+                <a href="business-list.html" data-subcategory="فست فود"><i class="fas fa-hamburger"></i> فست فود</a>
+                <a href="business-list.html" data-subcategory="کافه و کافی شاپ"><i class="fas fa-mug-hot"></i> کافه و
+                    کافی شاپ</a>
+                <a href="business-list.html" data-subcategory="بستنی فروشی"><i class="fas fa-ice-cream"></i> بستنی
+                    فروشی</a>
+                <a href="business-list.html" data-subcategory="نانوایی"><i class="fas fa-bread-slice"></i> نانوایی</a>
+                <a href="business-list.html" data-subcategory="تهیه غذا و کترینگ"><i class="fas fa-utensils"></i> تهیه
+                    غذا و کترینگ</a>
+                <a href="business-list.html" data-subcategory="قنادی"><i class="fas fa-cake-candles"></i> قنادی</a>
+                <a href="business-list.html" data-subcategory="کله پزی"><i class="fas fa-drumstick-bite"></i> کله
+                    پزی</a>
+                <a href="business-list.html" data-subcategory="میوه فروشی"><i class="fas fa-apple-alt"></i> میوه
+                    فروشی</a>
+                <a href="business-list.html" data-subcategory="آش و حلیم فروشی"><i class="fas fa-utensil-spoon"></i> آش
+                    و حلیم فروشی</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="assets/js/page-manager.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/blog.js"></script>
+</body>
+
+</html>
